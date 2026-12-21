@@ -22,6 +22,12 @@
           "description": "免费使用 AI",
           "url": "https://www.perplexity.ai/",
           "logo": "default-link.png"
+        },
+        {
+          "title": "MixAI",
+          "description": "多模型 API 网关，可按分组查看模型报价",
+          "url": "https://imixai.xyz/",
+          "logo": "default-link.png"
         }
       ]
     },
